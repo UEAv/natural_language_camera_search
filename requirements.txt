@@ -1,0 +1,23 @@
+# Core AI, Computer Vision, and Numerical Computing
+torch
+torchvision
+open-clip-torch
+Pillow
+numpy
+
+# Vector Similarity Search
+faiss-cpu
+
+# Backend API and Configuration
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+
+# Frontend, HTTP Client, and Analytics
+streamlit
+requests
+pandas
+
+# Testing
+pytest

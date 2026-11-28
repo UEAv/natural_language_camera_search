@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment variables (never commit to Git)
+.env
+
+# Generated datasets, embeddings, vector indexes, databases, and streams
+data/raw/
+data/embeddings/
+data/faiss_index/
+data/db/
+data/streams/
+
+# Editor and OS metadata files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal planning notes
+2026-11-10 15 15 55.png
+phase by phase implementation steps.md
+prompt.md
